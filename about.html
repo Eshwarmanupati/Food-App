@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FoodExpress — About</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="brand">FoodExpress</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="orders.html">Orders</a>
+      <a href="about.html" class="active">About</a>
+    </nav>
+  </header>
+
+  <main class="panel">
+    <h2>About this Demo</h2>
+    <p class="muted">This static site demonstrates creational design patterns implemented in JavaScript. Files are standalone and share <code>style.css</code> and <code>app.js</code>.</p>
+    <ul>
+      <li>Singleton — AppConfig</li>
+      <li>Factory / Abstract Factory — Menu & item creation</li>
+      <li>Builder — OrderBuilder</li>
+      <li>Prototype — cloneOrder</li>
+    </ul>
+    <p class="small muted">Deploy these files on GitHub Pages by pushing them to your repository and enabling Pages in repo Settings (or push `gh-pages` branch).</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FoodExpress — Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="brand">FoodExpress</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="orders.html">Orders</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section class="panel">
+      <h2>Menu (Factory & Abstract Factory)</h2>
+      <p class="muted">Choose cuisine and click <strong>Add</strong> to create an order instantly.</p>
+
+      <label for="cuisine">Cuisine</label>
+      <select id="cuisine">
+        <option value="italian">Italian</option>
+        <option value="indian">Indian</option>
+        <option value="fastfood">Fast Food</option>
+      </select>
+
+      <label for="customer">Customer</label>
+      <input id="customer" placeholder="e.g., Alice" />
+
+      <label for="notes">Notes</label>
+      <input id="notes" placeholder="e.g., extra spicy" />
+
+      <div style="display:flex; gap:10px; margin-bottom:12px;">
+        <button id="add-random">Add Random Item</button>
+        <button id="create-order" class="ghost">Create Order (from picks)</button>
+      </div>
+
+      <div class="food-list" id="menu"></div>
+    </section>
+
+    <aside class="panel" style="width:360px;">
+      <h3>Staged Items</h3>
+      <div id="stagedList" class="small muted">No items picked.</div>
+
+      <h3 style="margin-top:16px;">Quick Help</h3>
+      <div class="small muted">Add → instant order. Pick → adds to staged items for multi-item order.</div>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
